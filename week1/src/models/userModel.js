@@ -16,6 +16,3 @@ export const Users = [
         password: "david",
     }
 ]
-
-// console.log(`this is first user ${Users[0].name}`)
-
