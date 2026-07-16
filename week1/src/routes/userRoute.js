@@ -8,7 +8,7 @@ const userRoute = Router();
 
 
 
-userRoute.get('/users', async (req, res)=>{
+userRoute.get('/', async (req, res)=>{
  
  const users = Users;
 
